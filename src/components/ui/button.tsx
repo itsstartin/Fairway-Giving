@@ -9,17 +9,21 @@ const buttonVariants = cva(
   {
     variants: {
       variant: {
-        default: "bg-primary text-primary-foreground hover:bg-primary/90",
+        default: "bg-primary text-primary-foreground hover:bg-primary/90 shadow-soft",
         destructive: "bg-destructive text-destructive-foreground hover:bg-destructive/90",
-        outline: "border border-input bg-background hover:bg-accent hover:text-accent-foreground",
+        outline: "border border-primary/20 bg-transparent text-foreground hover:bg-secondary hover:border-primary/40",
         secondary: "bg-secondary text-secondary-foreground hover:bg-secondary/80",
-        ghost: "hover:bg-accent hover:text-accent-foreground",
+        ghost: "hover:bg-secondary hover:text-foreground",
         link: "text-primary underline-offset-4 hover:underline",
+        hero: "bg-emerald-grad text-primary-foreground shadow-lift hover:scale-[1.02] hover:shadow-lift transition-base",
+        accent: "bg-accent text-accent-foreground hover:bg-accent/90 shadow-soft",
+        gold: "bg-gold text-gold-foreground hover:bg-gold/90 shadow-soft",
       },
       size: {
-        default: "h-10 px-4 py-2",
-        sm: "h-9 rounded-md px-3",
-        lg: "h-11 rounded-md px-8",
+        default: "h-10 px-5 py-2",
+        sm: "h-9 rounded-md px-3.5",
+        lg: "h-12 rounded-lg px-7 text-base",
+        xl: "h-14 rounded-xl px-9 text-base",
         icon: "h-10 w-10",
       },
     },
