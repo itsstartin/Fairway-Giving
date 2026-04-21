@@ -16,9 +16,10 @@ interface Charity {
   is_featured: boolean;
 }
 
+const EASE: [number, number, number, number] = [0.32, 0.72, 0, 1];
 const fade = {
   hidden: { opacity: 0, y: 16 },
-  show: (i = 0) => ({ opacity: 1, y: 0, transition: { duration: 0.6, delay: i * 0.08, ease: [0.32, 0.72, 0, 1] } }),
+  show: (i: number = 0) => ({ opacity: 1, y: 0, transition: { duration: 0.6, delay: i * 0.08, ease: EASE } }),
 };
 
 export default function Index() {
