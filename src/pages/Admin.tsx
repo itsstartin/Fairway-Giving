@@ -423,7 +423,7 @@ function WinnersTab() {
   }
   useEffect(() => { load(); }, []);
 
-  async function update(id: string, patch: Partial<WinnerRow>) {
+  async function update(id: string, patch: { proof_status?: string; payout_status?: string }) {
     const { error } = await supabase.from("draw_winners").update(patch).eq("id", id);
     if (error) toast({ variant: "destructive", title: "Error", description: error.message });
     else load();
