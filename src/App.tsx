@@ -16,9 +16,11 @@ import Draws from "./pages/Draws.tsx";
 import Dashboard from "./pages/Dashboard.tsx";
 import Admin from "./pages/Admin.tsx";
 
+
 const queryClient = new QueryClient();
 
 const App = () => (
+  
   <QueryClientProvider client={queryClient}>
     <TooltipProvider>
       <Toaster />
@@ -43,3 +45,4 @@ const App = () => (
 );
 
 export default App;
+
